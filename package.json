@@ -1,0 +1,12 @@
+{
+  "name": "algorithm-contest-solvers",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test tests/solvers.test.mjs",
+    "benchmark:cube": "node benchmarks/cube.mjs"
+  }
+}

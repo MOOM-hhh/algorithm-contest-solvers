@@ -1,0 +1,9 @@
+node_modules/
+out/
+.makefun/
+.makefun-*/
+.env
+.env.*
+credentials
+wallet.json
+*.bundle
